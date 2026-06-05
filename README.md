@@ -720,7 +720,7 @@ sequenceDiagram
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/gholipourhadi/library-seat-reservation.git
 ```
 
 ### 2. Open the project in IntelliJ IDEA
@@ -748,13 +748,13 @@ spring.application.name=library-seat-reservation
 
 spring.datasource.url=jdbc:mysql://localhost:3306/library_seat_reservation
 spring.datasource.username=library_user
-spring.datasource.password=Library123!
+spring.datasource.password= *******
 
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
 
-app.jwt.secret=ThisIsASecretKeyForLibrarySeatReservationProject123456789
+app.jwt.secret=*******
 app.jwt.expiration-ms=86400000
 ```
 
