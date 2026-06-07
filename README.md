@@ -2,13 +2,12 @@
 
 ## Description
 
-The Library Seat Reservation System is a backend REST API application designed to help users reserve seats in a library easily and efficiently.
-
-Users can register, log in, view available libraries, check available seats, create reservations, update reservation time, cancel reservations, and view their own reservations.
-
-The application is built with Java, Spring Boot, Spring Data JPA, Spring Security, JWT Bearer Authentication, and MySQL. It demonstrates CRUD operations, database relationships, JPA inheritance, business logic, validation, and REST API best practices.
-
-The main goal of this project is to simplify seat management inside libraries and prevent overlapping reservations for the same seat.
+The Library Seat Reservation System helps users find and reserve study seats in a library quickly and easily.
+Instead of searching for an available place manually, users can view libraries, check available seats, and book a seat for a specific date and time.
+The application helps libraries organize seat usage and prevents two users from booking the same seat at the same time.
+Users can also view their own reservations, update booking times, or cancel a reservation when they no longer need it.
+This makes the reservation process clearer, faster, and more reliable for both students and library staff.
+The goal of the project is to create a simple and practical reservation system that improves the library experience.
 
 ---
 
