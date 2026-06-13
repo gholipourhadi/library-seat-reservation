@@ -24,7 +24,7 @@ public class ReservationController {
         return reservationService.createReservation(request);
     }
 
-    @PatchMapping("/{id}")
+    @PutMapping ("/{id}")
     public ReservationResponse updateReservation(@PathVariable Long id, @Valid @RequestBody ReservationUpdateRequest request) {
         return reservationService.updateReservation(id, request);
     }
