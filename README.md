@@ -102,7 +102,7 @@ The goal of the project is to create a simple and practical reservation system t
 | Method | Route | Description | Auth Required |
 |---|---|---|---|
 | POST | `/reservations` | Create a new seat reservation | Yes |
-| PATCH | `/reservations/{id}` | Update an existing reservation date or time | Yes |
+| PUT | `/reservations/{id}` | Update an existing reservation date or time | Yes |
 | DELETE | `/reservations/{id}` | Cancel an existing reservation | Yes |
 
 ---
@@ -380,11 +380,11 @@ Data OUT:
 
 ### Update Reservation
 
-`PATCH /reservations/{id}`
+`PUT /reservations/{id}`
 
 Example:
 
-`PATCH /reservations/2`
+`PUT /reservations/2`
 
 Header:
 
@@ -700,7 +700,7 @@ sequenceDiagram
     DB-->>API: Reservation saved
     API-->>User: ReservationResponse
 
-    User->>API: PATCH /reservations/{id}
+    User->>API: PUT /reservations/{id}
     API->>DB: Validate reservation belongs to user
     API->>DB: Check new time overlap
     API->>DB: Update reservation
